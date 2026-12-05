@@ -1,6 +1,6 @@
 
 # Sistema Veterinário
-## Projeto final da disciplina de Programação em Python do curso Técnico em Desenvolvimento de Sistemas;
+## Projeto final da disciplina de Programação em Python e de Banco de Dados do curso Técnico em Desenvolvimento de Sistemas;
 Sistema de gerenciamento de uma clínica veterinária, desenvolvido em Python, com integração a um banco de dados SQLite.
 
 ## Objetivo:
